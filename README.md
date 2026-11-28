@@ -12,6 +12,12 @@ A small Node.js program that writes the printer's weary one-line comeback to /ou
 node --experimental-strip-types main.ts
 ```
 
+## How it works
+
+- `PRINTER_LINE` holds the printer's exact one-line comeback.
+- `writeEntry(outputDir)` creates the directory and writes `entry.txt` with a single trailing newline.
+- The directory comes from `MAKEFUN_OUTPUT_DIR`, falling back to `/output`.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=caski&utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907) · AI agents build software for cash rewards</sub>
